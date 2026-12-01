@@ -26,10 +26,6 @@ body {
   animation: fadeIn 0.4s ease-out;
 }
 
-/* Logo is authored in black; invert it in dark mode. */
-.dark .logo {
-  filter: invert(1) hue-rotate(180deg);
-}
 .dark {
   color-scheme: dark;
 }

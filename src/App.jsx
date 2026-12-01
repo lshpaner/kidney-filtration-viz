@@ -1,5 +1,6 @@
 import kidneyImage from './assets/kidney-cross-section.webp'
-import kfdLogo from '/kfd_logo_black.svg' 
+import kfdLogo from '/kfd_logo_black.svg'
+import kfdLogoWhite from '/kfd_logo_white.svg'
 import React, { useState, useEffect } from 'react';
 import { Play, Pause, RotateCcw, Info, Droplet, AlertCircle, Sun, Moon } from 'lucide-react';
 import { useTheme } from './hooks/useTheme';
@@ -434,7 +435,7 @@ const KidneyFiltrationDemo = () => {
         <div className="p-8">
         <div className="mb-8">
           <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-3">
-            <img src={kfdLogo} alt="Kidney Filtration Dynamics" className="logo h-20 md:h-28" />
+            <img src={dark ? kfdLogoWhite : kfdLogo} alt="Kidney Filtration Dynamics" className="h-20 md:h-28" />
             <h1 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-100 -mt-4 ">
               Healthy vs. Chronic Kidney Disease
             </h1>
